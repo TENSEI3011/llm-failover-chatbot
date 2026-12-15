@@ -1,4 +1,4 @@
-# Lyftr LLM Chatbot — Key Failover + Response Caching
+# LLM Chatbot — Key Failover + Response Caching
 
 React (Vite) frontend · FastAPI backend · LiteLLM gateway · SQLite storage.
 
