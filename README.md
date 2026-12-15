@@ -8,7 +8,6 @@ React (Vite) frontend · FastAPI backend · LiteLLM gateway · SQLite storage.
 - Backend:  https://lyftr-chat-backend-i2gc.onrender.com (`/health`, `/chat`, `/sessions/{id}/messages`)
   - Health: https://lyftr-chat-backend-i2gc.onrender.com/health
   - Free Render instance: the first request after ~15 min idle can take ~30 s to wake up.
-- Demo video: _link added in the submission form_
 
 ## 2. Run locally
 
