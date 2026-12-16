@@ -1,5 +1,7 @@
 # LLM Chatbot — Key Failover + Response Caching
 
+[![ci](https://github.com/TENSEI3011/llm-failover-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/TENSEI3011/llm-failover-chatbot/actions/workflows/ci.yml)
+
 React (Vite) frontend · FastAPI backend · LiteLLM gateway · SQLite storage.
 
 ## 1. Live URLs
